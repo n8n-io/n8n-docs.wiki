@@ -17,6 +17,18 @@ Write zero to nine in letters, 10 and above in numerals.
 
 [More info](https://docs.microsoft.com/en-us/style-guide/numbers)
 
+### Links
+
+All links open in new tab. Use the following syntax:
+
+[link name](link-url){:target="_blank" .external}
+
+Indicate external links using an arrow, like so:
+
+[commits &#129109;](https://github.com/n8n-io/n8n/compare/n8n@0.176.0...n8n@0.177.0){:target="_blank" .external-link}
+
+Note that the `.external-link` class currently doesn't do anything. However, it effectively tags all external links, making them easy to find - and to re-style in future if we want to.
+
 ### Screenshots
 
 Use screenshots sparingly. The incur maintenance load.
