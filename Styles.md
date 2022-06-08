@@ -22,7 +22,7 @@ Write zero to nine in letters, 10 and above in numerals.
 All links open in new tab. Use the following syntax:
 
 ```
-[link name](link-url){:target="_blank" .external}
+[link name](link-url){:target="_blank"}
 ```
 
 Indicate external links using a class, like so:
