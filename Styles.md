@@ -19,7 +19,7 @@ Write zero to nine in letters, 10 and above in numerals.
 
 ### Links
 
-All links open in new tab. Use the following syntax:
+All external links open in new tab. Use the following syntax:
 
 ```
 [link name](link-url){:target="_blank"}
