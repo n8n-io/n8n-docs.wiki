@@ -36,7 +36,7 @@ Note that the `.external-link` class currently doesn't do anything. However, it 
 
 ### Screenshots
 
-Use screenshots sparingly. The incur maintenance load.
+Use screenshots sparingly. They incur maintenance load.
 
 **Any information in a screenshot must also be described in text.**
 
