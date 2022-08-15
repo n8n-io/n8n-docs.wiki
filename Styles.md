@@ -34,24 +34,6 @@ Indicate external links using a class, like so:
 
 Note that the `.external-link` class currently doesn't do anything. However, it effectively tags all external links, making them easy to find - and to re-style in future if we want to.
 
-### Screenshots
-
-Use screenshots sparingly. They incur maintenance load.
-
-**Any information in a screenshot must also be described in text.**
-
-If your contribution includes screenshots, please make sure that they meet the following criteria:
-
-- Provide alt text
-- Only the Editor UI appears in the screenshot. Anything else, like the browser frame, tabs, and so on, should be omitted.
-- After zooming in once, the Editor UI is 23 boxes wide and 9 boxes tall.
-- The nodes have a distance of two boxes between them.
-- The nodes fit inside the boxes (as much as they can).
-- The workflow is centred in the Editor canvas.
-- If the workflow uses a Trigger node, the Start node doesn't appear in the Editor canvas.
-- In recorded GIFs, the cursor movements in the GIF are slow and easy to follow. A good rule of thumb is that the speed should be about 75% of your regular speed. In any case, make sure that GIFs capture every step of the process at a steady pace.
-- Optimize your images. PNGs can use [TinyPNG](https://tinypng.com/) for quick optimization.
-
 ## Linting
 
 n8n uses [Vale](https://docs.errata.ai/) to lint documentation. Linting supports writing quality, and helps writers use the style guide.
