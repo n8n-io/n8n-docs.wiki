@@ -4,7 +4,7 @@ We base our styles on the [Microsoft Writing Style Guide](https://docs.microsoft
 
 ## Quickstart
 
-### Formatting
+### Text formatting
 
 * Headings: sentence case ([more info](https://docs.microsoft.com/en-us/style-guide/scannable-content/headings#formatting-headings))
 * UI elements: bold ([more info](https://docs.microsoft.com/en-us/style-guide/procedures-instructions/formatting-text-in-instructions))
@@ -33,6 +33,13 @@ Indicate external links using a class, like so:
 ```
 
 Note that the `.external-link` class currently doesn't do anything. However, it effectively tags all external links, making them easy to find - and to re-style in future if we want to.
+
+## Code examples
+
+Use tabs not spaces. This is important because:
+
+* The n8n node linter enforces this convention. Any code samples in the 'Creating nodes' section could be copied into a user's node, then cause a linter fail if they use spaces.
+* To accommodate the node linter, we've configured MkDocs to use the preserved_tabs option in the SuperFences extension (more details [here](https://facelessuser.github.io/pymdown-extensions/extensions/superfences/#preserve-tabs)), along with some custom CSS to make the tabs a sensible width. Spaces _should_ still display ok, but spaces are safer.
 
 ## Linting
 
