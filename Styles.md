@@ -41,6 +41,16 @@ Use tabs not spaces. This is important because:
 * The n8n node linter enforces this convention. Any code samples in the 'Creating nodes' section could be copied into a user's node, then cause a linter fail if they use spaces.
 * To accommodate the node linter, we've configured MkDocs to use the preserved_tabs option in the SuperFences extension (more details [here](https://facelessuser.github.io/pymdown-extensions/extensions/superfences/#preserve-tabs)), along with some custom CSS to make the tabs a sensible width. Spaces _should_ still display ok, but spaces are safer.
 
+## Admonitions
+
+We have access to all the [admonitions styles](https://squidfunk.github.io/mkdocs-material/reference/admonitions/) provided by the Material theme. Use them as follows:
+
+* `note` for general notes, information you want to stand out.
+* `warning` if something has risks or unexpected behaviours.
+* `danger` if something is a high security risk (such as opening a tunnel to your local n8n instance), or destructive (the user can permanently lose data if they do this wrong)
+
+**Don't over-use admonitions. They lose their effectiveness if they're used a lot.**
+
 ## Linting
 
 n8n uses [Vale](https://docs.errata.ai/) to lint documentation. Linting supports writing quality, and helps writers use the style guide.
