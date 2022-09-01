@@ -23,12 +23,6 @@ Write zero to nine in letters, 10 and above in numerals.
 All external links open in new tab. Use the following syntax:
 
 ```
-[link name](link-url){:target="_blank" class=.external-link}
-```
-
-Indicate external links using a class, like so:
-
-```
 [commits](https://github.com/n8n-io/n8n/compare/n8n@0.176.0...n8n@0.177.0){:target="_blank" .external-link}
 ```
 
