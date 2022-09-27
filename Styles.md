@@ -46,6 +46,8 @@ We have access to all the [admonitions styles](https://squidfunk.github.io/mkdoc
 
 **Don't over-use admonitions. They lose their effectiveness if they're used a lot.**
 
+We also have a custom admonition, "Details". Use this when creating expandable text. You can see an example in the Google Credentials doc.
+
 ## Linting
 
 n8n uses [Vale](https://docs.errata.ai/) to lint documentation. Linting supports writing quality, and helps writers use the style guide.
