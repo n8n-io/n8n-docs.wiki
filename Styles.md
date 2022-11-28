@@ -33,7 +33,7 @@ Note that the `.external-link` class currently doesn't do anything. However, it 
 Use tabs not spaces. This is important because:
 
 * The n8n node linter enforces this convention. Any code samples in the 'Creating nodes' section could be copied into a user's node, then cause a linter fail if they use spaces.
-* To accommodate the node linter, we've configured MkDocs to use the preserved_tabs option in the SuperFences extension (more details [here](https://facelessuser.github.io/pymdown-extensions/extensions/superfences/#preserve-tabs)), along with some custom CSS to make the tabs a sensible width. Spaces _should_ still display ok, but spaces are safer.
+* To accommodate the node linter, we've configured MkDocs to use the preserved_tabs option in the SuperFences extension (more details [here](https://facelessuser.github.io/pymdown-extensions/extensions/superfences/#preserve-tabs)), along with some custom CSS to make the tabs a sensible width. Spaces _should_ still display ok, but tabs are safer.
 
 ## Admonitions
 
