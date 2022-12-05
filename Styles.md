@@ -42,7 +42,7 @@ We have access to all the [admonitions styles](https://squidfunk.github.io/mkdoc
 * `note` for general notes, information you want to stand out.
 * `warning` if something has risks or unexpected behaviours.
 * `danger` if something is a high security risk (such as opening a tunnel to your local n8n instance), or destructive (the user can permanently lose data if they do this wrong)
-* `info` for feature restriction boxes.
+* `info` for feature restriction boxes (features limited to certain platforms or pricing tiers)
 
 **Don't over-use admonitions. They lose their effectiveness if they're used a lot.**
 
