@@ -63,10 +63,11 @@ Vale can be run locally (on your machine) or remotely (as part of a CI process) 
 
 ### Running Vale locally
 
-1. Follow the Vale docs to [install Vale CLI](https://docs.errata.ai/vale/install)
+1. Follow the Vale docs to [install Vale CLI](!!! note "Latest version"
+	This is the `latest` version. n8n recommends using the `latest` version. The `next` version may be unstable. To report issues, use the [forum](https://community.n8n.io/c/questions/12){:target=_blank .external-link}.)
 2. Choose whether to lint from the command line, or install a text editor plugin:
     1. Running `vale --glob='*.md' docs` will lint all Markdown files in the `docs` directory
-    2. Or install a plugin and view problems automatically in your text editor. Browse the [docs](https://docs.errata.ai/) to see options.
+    2. Or install a plugin and view problems automatically in your text editor. If using VS Code, install [vale-vscode](https://github.com/chrischinchilla/vale-vscode) by ChrisChinchilla.
 
 ## Writing tips
 
