@@ -46,7 +46,9 @@ We have access to all the [admonitions styles](https://squidfunk.github.io/mkdoc
 
 **Don't over-use admonitions. They lose their effectiveness if they're used a lot.**
 
-We also have a custom admonition, "Details". Use this when creating expandable text. You can see an example in the Google Credentials doc.
+## Details
+
+Details are similar to admonitions, but are collapsed. The user clicks to expand. You can see an example in the [Google Credentials docs](https://docs.n8n.io/integrations/builtin/credentials/google/oauth-generic/).
 
 ## Linting
 
