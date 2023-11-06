@@ -46,9 +46,29 @@ We have access to all the [admonitions styles](https://squidfunk.github.io/mkdoc
 
 **Don't over-use admonitions. They lose their effectiveness if they're used a lot.**
 
-## Details
+We use an experimental syntax:
 
-Details are similar to admonitions, but are collapsed. The user clicks to expand. You can see an example in the [Google Credentials docs](https://docs.n8n.io/integrations/builtin/credentials/google/oauth-generic/).
+```
+/// note | Admonition title
+Some admonition content.
+///
+```
+
+
+## Collapsible admonition blocks
+
+Similar to admonitions, but are collapsed. The user clicks to expand. 
+
+For details we use the main [Material theme syntax](https://squidfunk.github.io/mkdocs-material/reference/admonitions/#collapsible-blocks):
+
+```
+??? note "Admonition title"
+    Some admonition content.
+```
+
+Note the indentation.
+
+We have a custom collapsible admonition, "Details". You can see an example in the [Google Credentials docs](https://docs.n8n.io/integrations/builtin/credentials/google/oauth-generic/).
 
 ## Linting
 
