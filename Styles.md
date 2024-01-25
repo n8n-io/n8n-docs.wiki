@@ -90,6 +90,11 @@ Vale can be run locally (on your machine) or remotely (as part of a CI process) 
     1. Running `vale --glob='*.md' docs` will lint all Markdown files in the `docs` directory
     2. Or install a plugin and view problems automatically in your text editor. If using VS Code, install [vale-vscode](https://github.com/chrischinchilla/vale-vscode) by ChrisChinchilla.
 
+### View the GitHub Action linting output
+
+https://github.com/n8n-io/n8n-docs/assets/10284570/c15d45bb-4c7c-4bca-878c-c8fab919fd0c
+
+
 ## Writing tips
 
 * Plain language:
