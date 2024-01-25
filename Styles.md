@@ -72,27 +72,48 @@ We have a custom collapsible admonition, "Details". You can see an example in th
 
 ## Linting
 
-n8n uses [Vale](https://docs.errata.ai/) to lint documentation. Linting supports writing quality, and helps writers use the style guide.
+n8n uses [Vale](https://docs.errata.ai/) and [Lexi](https://github.com/Rebilly/lexi/tree/main) to lint documentation. Linting supports writing quality, and helps writers use the style guide.
 
 The setup comprises:
 
 - A `.vale.ini` file in the root of the repo, containing the configuration
 - A `styles` directory, containing the style definitions. This includes off-the-shelf style libraries for Microsoft, write-good, and alex.
+- Two GitHub Actions: one to run Vale and one to run Lexi.
 
-### Using Vale
+### Vale
 
-Vale can be run locally (on your machine) or remotely (as part of a CI process) We use the GitHub Action, but we don't currently allow it to fail pull requests, because Vale is detecting some false positives.
+Vale is a text linter that checks for spelling, grammar, and style guide adherence. Vale can be run locally (on your machine) or remotely (as part of a CI process) We use the GitHub Action, but we don't currently allow it to fail pull requests, because Vale is detecting some false positives.
 
-### Running Vale locally
+#### Running Vale locally
 
 1. Follow the Vale docs to [install Vale CLI](https://vale.sh/docs/vale-cli/installation/).
 2. Choose whether to lint from the command line, or install a text editor plugin:
     1. Running `vale --glob='*.md' docs` will lint all Markdown files in the `docs` directory
     2. Or install a plugin and view problems automatically in your text editor. If using VS Code, install [vale-vscode](https://github.com/chrischinchilla/vale-vscode) by ChrisChinchilla.
 
-### View the GitHub Action linting output
+#### View the GitHub Action linting output
 
 https://github.com/n8n-io/n8n-docs/assets/10284570/c15d45bb-4c7c-4bca-878c-c8fab919fd0c
+
+### Lexi
+
+Lexi measures the complexity of writing in Markdown files. It's the product of extensive research and testing (more info here: https://youtu.be/BRZqQ6AjPc0?si=UZOBUpotnDs-bL0n) It applies several different ways of measuring complexity, to come up with a combined readability score.
+
+The team behind Lexi recommend an ideal combined readability score of 60 or higher.
+
+These are the targets for each individual measure:
+
+> Metric | Range | Ideal score
+> --- | --- | ---
+> Flesch Reading Ease | 100 (very easy read) to 0 (extremely difficult read) | 60
+> Gunning Fog | 6 (very easy read) to 17 (extremely difficult read) | 8 or less
+> Auto. Read. Index | 6 (very easy read) to 14 (extremely difficult read) | 8 or less
+> Coleman Liau Index | 6 (very easy read) to 17 (extremely difficult read) | 8 or less
+> Dale-Chall Readability | 4.9 (very easy read) to 9.9 (extremely difficult read) | 6.9 or less
+
+
+https://github.com/n8n-io/n8n-docs/assets/10284570/75844191-2baf-4893-9474-e74994caa367
+
 
 
 ## Writing tips
