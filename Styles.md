@@ -1,6 +1,6 @@
 # n8n docs writing style
 
-We base our styles on the [Microsoft Writing Style Guide](https://docs.microsoft.com/en-us/style-guide/welcome/)
+We base our styles loosely on the [Microsoft Writing Style Guide](https://docs.microsoft.com/en-us/style-guide/welcome/).
 
 ## Quickstart
 
@@ -81,7 +81,7 @@ The setup comprises:
 
 ### Using Vale
 
-Vale can be run locally (on your machine) or remotely (as part of a CI process) Due to the current state of the docs, we are holding off on implementing the [Vale GitHub Action](https://github.com/errata-ai/vale-action) in our CI.
+Vale can be run locally (on your machine) or remotely (as part of a CI process) We use the GitHub Action, but we don't currently allow it to fail pull requests, because Vale is detecting some false positives.
 
 ### Running Vale locally
 
