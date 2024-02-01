@@ -111,6 +111,7 @@ These are the targets for each individual measure:
 > Coleman Liau Index | 6 (very easy read) to 17 (extremely difficult read) | 8 or less
 > Dale-Chall Readability | 4.9 (very easy read) to 9.9 (extremely difficult read) | 6.9 or less
 
+Lexi adds the report to the conversation on your pull request. If you make changes, Lexi runs again. You can see reports for different commits by clicking **edited**.
 
 https://github.com/n8n-io/n8n-docs/assets/10284570/75844191-2baf-4893-9474-e74994caa367
 
