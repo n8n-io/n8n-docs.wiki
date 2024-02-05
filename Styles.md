@@ -95,6 +95,16 @@ Vale is a text linter that checks for spelling, grammar, and style guide adheren
 
 https://github.com/n8n-io/n8n-docs/assets/10284570/c15d45bb-4c7c-4bca-878c-c8fab919fd0c
 
+#### Create custom rules and configure Vale
+
+Vale supports complex rule setups.The [Vale docs](https://vale.sh/docs/) are a good starting point. There is a [playground to help you create rules](https://studio.vale.sh/). The #testthedocs channel in the [Write the Docs Slack](https://www.writethedocs.org/slack/) is a source of support.
+
+In the n8n docs:
+
+* `/styles` contains the dictionaries, style libraries, and most custom rules (some ignore patterns are defined in `.vale.ini`, which is in the root of the project)
+* `/styles/config/vocabularies/default` contains the two files to add vocabulary to if you want Vale to accept or reject it. For example, you will often need to add brand names to `accept.txt`.
+* `/style/n8n-styles` is the directory for custom rules.
+
 ### Lexi
 
 Lexi measures the complexity of writing in Markdown files. It's the product of extensive research and testing (more info here: https://youtu.be/BRZqQ6AjPc0?si=UZOBUpotnDs-bL0n) It applies several different ways of measuring complexity, to come up with a combined readability score.
