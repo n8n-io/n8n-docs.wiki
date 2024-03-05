@@ -29,6 +29,14 @@ Add a screenshot if it’s very hard to be clear about the information in text, 
     
 2. Follow the [Snagit docs](https://www.techsmith.com/learn/tutorials/snagit/snagit-themes/#h-import-a-theme) to import it
 
+## Brand colors
+
+We use the brand colors when annotating screenshots. These are included in the Snagit theme. If you don't have Snagit, add these colors to your screenshot tool:
+
+* #101330 - a dark blue. Use this for most annotations (arrows, boxes, text)
+* #1C9985 - green. Use as secondary color if needed, or if blue won't stand out.
+* #BF2F51 - pink/red. Rarely used. Bit of a danger signal
+
 ## Creating a screenshot
 
 - Use the Snagit theme
