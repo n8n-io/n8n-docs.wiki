@@ -21,12 +21,9 @@ Add a screenshot if it’s very hard to be clear about the information in text, 
 
 ## Tooling
 
-### Snagit theme
+### Snagit theme (internal users only)
 
-1. Download the theme:
-    
-    [n8n-docs-2022.snagtheme](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/3c06d1a3-eacf-4aa4-a3f4-de796a65824d/n8n-docs-2022.snagtheme)
-    
+1. Download the theme: https://www.notion.so/n8n/Screenshots-and-diagrams-baf17e5d480b407aac643218a0043141?pvs=4#752f85845799458daa009ea9cf2e5c32
 2. Follow the [Snagit docs](https://www.techsmith.com/learn/tutorials/snagit/snagit-themes/#h-import-a-theme) to import it
 
 ## Brand colors
