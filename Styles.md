@@ -8,7 +8,7 @@ We base our styles loosely on the [Microsoft Writing Style Guide](https://docs.m
 
 * Headings: sentence case ([more info](https://docs.microsoft.com/en-us/style-guide/scannable-content/headings#formatting-headings))
 * UI elements: bold ([more info](https://docs.microsoft.com/en-us/style-guide/procedures-instructions/formatting-text-in-instructions))
-* User input: bold, with italics for placeholders (see User input part way down [this page](https://docs.microsoft.com/en-us/style-guide/developer-content/formatting-developer-text-elements) for more info)
+* User input: code formatted. Placeholders as hyphenated words in angle brackets. For example `<your-root-directory>`.
 * File names, directory names, and paths: code formatted.
 * Make sure you match brand names precisely. For example: "GitHub", not "Github".
 
