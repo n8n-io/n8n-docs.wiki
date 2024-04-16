@@ -1,7 +1,5 @@
 # n8n docs writing style
 
-We base our styles loosely on the [Microsoft Writing Style Guide](https://docs.microsoft.com/en-us/style-guide/welcome/).
-
 ## Quickstart
 
 ### Text formatting
