@@ -68,6 +68,12 @@ Note the indentation.
 
 We have a custom collapsible admonition, "Details". You can see an example in the [Google Credentials docs](https://docs.n8n.io/integrations/builtin/credentials/google/oauth-generic/).
 
+## Plain language
+
+* Clearly explain each step of the process you are documenting.
+* Use present tense, active voice, and "you"-form to address the readers.
+* Keep your writing as concise as possible. [Hemingway](https://hemingwayapp.com/) is a free browser app to measure language complexity. There is no fixed rule about what grade to aim for, but the lower the reading grade, the better.
+
 ## Linting
 
 n8n uses [Vale](https://docs.errata.ai/) and [Lexi](https://github.com/Rebilly/lexi/tree/main) to lint documentation. Linting supports writing quality, and helps writers use the style guide.
@@ -123,11 +129,3 @@ Lexi adds the report to the conversation on your pull request. If you make chang
 
 https://github.com/n8n-io/n8n-docs/assets/10284570/75844191-2baf-4893-9474-e74994caa367
 
-
-
-## Writing tips
-
-* Plain language:
-  * Clearly explain each step of the process you are documenting.
-  * Use present tense, active voice, and "you"-form to address the readers.
-  * Keep your writing as concise as possible. [Hemingway](https://hemingwayapp.com/) is a free browser app to measure language complexity. There is no fixed rule about what grade to aim for, but the lower the reading grade, the better.
