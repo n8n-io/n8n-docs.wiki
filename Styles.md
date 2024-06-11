@@ -107,7 +107,7 @@ In the n8n docs:
 
 * `/styles` contains the dictionaries, style libraries, and most custom rules (some ignore patterns are defined in `.vale.ini`, which is in the root of the project)
 * `/styles/config/vocabularies/default` contains the two files to add vocabulary to if you want Vale to accept or reject it. For example, you will often need to add brand names to `accept.txt`.
-* `/style/n8n-styles` is the directory for custom rules.
+* `/styles/n8n-styles` is the directory for custom rules.
 
 ### Lexi
 
