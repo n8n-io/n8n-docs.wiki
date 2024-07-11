@@ -88,7 +88,9 @@ Optimize your PNGs with [https://tinypng.com/](https://tinypng.com/)
 - Always add alt text
 
 Use this format:
-`<figure markdown="span">
+```
+<figure markdown="span">
 ![Enter alt text here](/my/relative/image/path/filename.png)
 <figcaption>Enter image caption here</figcaption>
-</figure>`
+</figure>
+```
