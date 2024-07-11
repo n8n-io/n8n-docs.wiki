@@ -8,7 +8,7 @@ The aim is to create screenshots that:
 
 The docs team uses Snagit for taking screenshots. This is a lightweight but full-featured screenshot tool. It allows us to use a shareable theme, to keep screenshots on-brand.
 
-**Understand:** [this Write the Docs talk](https://www.writethedocs.org/videos/prague/2020/future-proofing-your-support-visuals-jen-weaver/) is well worth a watch. It sets out the challenges of screenshots, and some techniques for handline them. The speaker works on a large team, so not everything applies to us (given the difference in scale), but it’s useful background.
+**Understand:** [this Write the Docs talk](https://www.writethedocs.org/videos/prague/2020/future-proofing-your-support-visuals-jen-weaver/) is well worth a watch. It sets out the challenges of screenshots, and some techniques for handling them. The speaker works on a large team, so not everything applies to us (given the difference in scale), but it’s useful background.
 
 ## Do you need a screenshot?
 
