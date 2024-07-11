@@ -86,3 +86,9 @@ Optimize your PNGs with [https://tinypng.com/](https://tinypng.com/)
 
 - All screenshots must be accompanied by text that contains the same info
 - Always add alt text
+
+Use this format:
+`<figure markdown="span">
+![Enter alt text here](/my/relative/image/path/filename.png)
+<figcaption>Enter image caption here</figcaption>
+</figure>`
