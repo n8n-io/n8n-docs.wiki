@@ -70,6 +70,28 @@ Note the indentation.
 
 We have a custom collapsible admonition, "Details". You can see an example in the [Google Credentials docs](https://docs.n8n.io/integrations/builtin/credentials/google/oauth-generic/).
 
+## Tabbed content
+
+When a block of content is different due to external considerations (platform, coding language etc) it **can** be useful to separate it using tabs, so the user sees only the content relevant to them. Using the material theme, tabbed content is denoted like this:
+
+```
+=== "First tab"
+
+    Content should be indented to match the " in the line above (four blank characters)
+    The indented content will be rendered following the normal Markdown syntax. To add a list:
+
+    * Item one
+    * Another item
+    * Still more items
+
+=== "Second tab"
+
+    1. Use tabbed sections sparingly as they could impact discoverability
+    2. The tabbed section ends when it is no longer indented
+
+```
+See the [material docs](https://squidfunk.github.io/mkdocs-material/reference/content-tabs) for more detail
+
 ## Plain language
 
 * Clearly explain each step of the process you are documenting.
