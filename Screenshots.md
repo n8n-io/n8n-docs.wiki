@@ -6,8 +6,6 @@ The aim is to create screenshots that:
 - Have as little maintenance overhead as possible
 - Are accessible
 
-The docs team uses Snagit for taking screenshots. This is a lightweight but full-featured screenshot tool. It allows us to use a shareable theme, to keep screenshots on-brand.
-
 **Understand:** [this Write the Docs talk](https://www.writethedocs.org/videos/prague/2020/future-proofing-your-support-visuals-jen-weaver/) is well worth a watch. It sets out the challenges of screenshots, and some techniques for handling them. The speaker works on a large team, so not everything applies to us (given the difference in scale), but it’s useful background.
 
 ## Do you need a screenshot?
@@ -21,14 +19,9 @@ Add a screenshot if it’s very hard to be clear about the information in text, 
 
 ## Tooling
 
-### Snagit theme (internal users only)
-
-1. Download the theme: https://www.notion.so/n8n/Screenshots-and-diagrams-baf17e5d480b407aac643218a0043141?pvs=4#752f85845799458daa009ea9cf2e5c32
-2. Follow the [Snagit docs](https://www.techsmith.com/learn/tutorials/snagit/snagit-themes/#h-import-a-theme) to import it
-
 ## Brand colors
 
-We use the brand colors when annotating screenshots. These are included in the Snagit theme. If you don't have Snagit, add these colors to your screenshot tool:
+We use the brand colors when annotating screenshots. 
 
 * #101330 - a dark blue. Use this for most annotations (arrows, boxes, text)
 * #1C9985 - green. Use as secondary color if needed, or if blue won't stand out.
@@ -36,7 +29,6 @@ We use the brand colors when annotating screenshots. These are included in the S
 
 ## Creating a screenshot
 
-- Use the Snagit theme
 - Avoid gifs. Because:
     - We have a growing amount of marketing video to cover this gap
     - gifs are a pain for both data load and maintenance
@@ -52,9 +44,7 @@ We use the brand colors when annotating screenshots. These are included in the S
 
 ### Hiding parts of the image
 
-Snagit has several techniques for removing or hiding parts of an image. Consider using the blur tool to hide irrelevant information and help users focus in on key parts of the image.
-
-**Note:** don’t use the auto-simplify tool. This generates a fully simplified screenshot. In most cases, we want to offer our users more context than this allows.
+Consider using the blur tool to hide irrelevant information and help users focus in on key parts of the image.
 
 **Warning:** simply blurring out information is not a secure way of hiding it. If your screenshot includes sensitive information, replace that information with fake examples before taking the screenshot.
 
@@ -69,23 +59,11 @@ The images live with the docs source code in the git repo. There is a dedicated 
 - Exception1: for commonly-used icons, place these in `_images/common-icons`
 - Exception 2: The current structure reflects resources inherited from a previous docs setup. You may sometimes find screenshots grouped by section rather than doc. This is gradually being overhauled.
 
-### Modular files
-
-All screenshots should include:
-
-1. The editable .snagx file
-2. The PNG to use in the docs
-
-Save these together in the appropriate directory under `docs/_images` in the docs repo.
-
 ### File size
 
-Optimize your PNGs with [https://tinypng.com/](https://tinypng.com/)
+Optimize your PNGs (this is usually an option when saving from most tools).
 
 ## Adding to docs
-
-- All screenshots must be accompanied by text that contains the same info
-- Always add alt text
 
 Use this format:
 ```
