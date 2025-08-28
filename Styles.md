@@ -116,7 +116,7 @@ Vale is a text linter that checks for spelling, grammar, and style guide adheren
 
 1. Follow the Vale docs to [install Vale CLI](https://vale.sh/docs/vale-cli/installation/).
 2. Choose whether to lint from the command line, or install a text editor plugin:
-    1. Running `vale --glob='*.md' docs` will lint all Markdown files in the `docs` directory
+    1. Running `vale --glob="*.md" docs` will lint all Markdown files in the `docs` directory
     2. Or install a plugin and view problems automatically in your text editor. If using VS Code, install [vale-vscode](https://github.com/chrischinchilla/vale-vscode) by ChrisChinchilla.
 
 #### View the GitHub Action linting output
